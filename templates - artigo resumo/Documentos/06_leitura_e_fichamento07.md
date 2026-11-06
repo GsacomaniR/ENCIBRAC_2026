@@ -7,7 +7,7 @@ Preencha uma cópia deste template para cada artigo selecionado.
 ## Identificação do artigo
 
 - Referência completa: `Y. Zhong, L. Yao and Y. Wang, "Enhanced Motor Imagery Decoding by Calibration Model-Assisted With Tactile ERD," in IEEE Transactions on Neural Systems and Rehabilitation Engineering,
-  vol. 31, pp. 4295-4305, 2023, doi: 10.1109/TNSRE.2023.3327788.`
+  vol. 31, pp. 4295-4305, 2023.`
 - DOI ou URL: `https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10296885`
 - Base de origem: `IEEE Xplore`
 - Leitor responsável: `Gustavo Sacomani Rafael`
