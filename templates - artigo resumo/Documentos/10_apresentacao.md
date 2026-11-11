@@ -6,7 +6,7 @@ Prepare uma apresentação clara do artigo e organize a participação do grupo.
 
 ## Dados da apresentação
 
-- Título do artigo: `[preencher]`
+- Título do artigo: `INTERFACES CÉREBRO-COMPUTADOR E FEEDBACK SOMATOSSENSORIAL NA RESTAURAÇÃO TÁTIL: UMA REVISÃO CRÍTICA DE ABORDAGENS NÃO INVASIVAS`
 - Evento ou disciplina: `[preencher]`
 - Data: `[dd/mm/aaaa]`
 - Tempo disponível: `[minutos]`
